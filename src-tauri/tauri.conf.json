@@ -1,7 +1,7 @@
 {
  "$schema":"https://schema.tauri.app/config/2",
  "productName":"Lightning Software",
- "version":"0.1.1",
+ "version":"0.1.2",
  "identifier":"com.lightningblade.software",
  "build":{"beforeBuildCommand":"npm run build","beforeDevCommand":"npm run dev","devUrl":"http://127.0.0.1:1420","frontendDist":"../dist"},
  "app":{"withGlobalTauri":true,"windows":[{"title":"Lightning Software","width":1120,"height":760,"minWidth":720,"minHeight":540,"resizable":true}],"security":{"csp":"default-src 'self'; connect-src ipc: http://ipc.localhost https://api.github.com https://YOUR-WORKER.example.workers.dev; style-src 'self' 'unsafe-inline'; img-src 'self' data:;" }},
