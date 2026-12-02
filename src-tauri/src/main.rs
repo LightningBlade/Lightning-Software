@@ -54,7 +54,7 @@ fn open_uri(_uri: &str) -> Result<(), String> {
 }
 
 #[cfg(target_os = "windows")]
-fn open_program(program: &str, args: &[impl AsRef<std::ffi::OsStr>]) -> Result<(), String> {
+fn open_program(program: &str, args: &[std::ffi::OsString]) -> Result<(), String> {
     std::process::Command::new(program)
         .args(args)
         .spawn()
@@ -63,7 +63,7 @@ fn open_program(program: &str, args: &[impl AsRef<std::ffi::OsStr>]) -> Result<(
 }
 
 #[cfg(not(target_os = "windows"))]
-fn open_program(_program: &str, _args: &[impl AsRef<std::ffi::OsStr>]) -> Result<(), String> {
+fn open_program(_program: &str, _args: &[std::ffi::OsString]) -> Result<(), String> {
     Err("This feature is available on Windows only".into())
 }
 
