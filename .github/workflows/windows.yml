@@ -60,11 +60,11 @@ jobs:
         if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.1.1
+          tag_name: v0.1.2
           target_commitish: main
-          name: Lightning Software v0.1.1
+          name: Lightning Software v0.1.2
           body: |
-            ## Lightning Software v0.1.1
+            ## Lightning Software v0.1.2
             - First Windows test build with native Windows utility shortcuts.
             - Added the app icon during the automated Windows build.
             - Includes safe links to built-in Windows tools and folders.
