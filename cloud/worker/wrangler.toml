@@ -1,0 +1,5 @@
+name = "lightning-software-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+[vars]
+ALLOWED_ORIGIN = "https://YOUR-WEBSITE.example"
