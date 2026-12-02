@@ -1,6 +1,11 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 #[tauri::command]
+fn open_release_page() -> Result<(), String> {
+    open_uri("https://github.com/LightningBlade/Lightning-Software/releases/latest")
+}
+
+#[tauri::command]
 fn open_system_info() -> Result<(), String> {
     open_uri("msinfo32")
 }
@@ -70,6 +75,7 @@ fn open_program(_program: &str, _args: &[std::ffi::OsString]) -> Result<(), Stri
 fn main() {
     tauri::Builder::default()
         .invoke_handler(tauri::generate_handler![
+            open_release_page,
             open_system_info,
             open_windows_security,
             open_privacy_settings,
