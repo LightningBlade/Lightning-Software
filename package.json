@@ -1,1 +1,1 @@
-{"name":"lightning-software","private":true,"version":"0.1.0","type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","tauri":"tauri","tauri:dev":"tauri dev","tauri:build":"tauri build"},"devDependencies":{"@tauri-apps/cli":"^2.0.0","vite":"^6.0.0"}}
+{"name":"lightning-software","private":true,"version":"0.1.1","type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","tauri":"tauri","tauri:dev":"tauri dev","tauri:build":"tauri build"},"devDependencies":{"@tauri-apps/cli":"^2.0.0","vite":"^6.0.0"}}
